@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-09-22T17:16:55.543023" rpa="false" schemaversion="5">
+<suite id="s1" name="E2E testing" source="/Users/rityjacob/Projects/Study/RPA/E-Commerce Test Automation Suite/Testcases/E2E_testing.robot">
+<test id="s1-t1" name="Open Website and Login" line="7">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:16:55.627515" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:16:55.627421" elapsed="1.540682"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:16:55.627149" elapsed="1.542546"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:16:57.171231" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:16:57.171008" elapsed="1.153593"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:16:57.170277" elapsed="1.154767"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:16:58.326740" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:16:58.326100" elapsed="0.115849"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:16:58.442237" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:16:58.442075" elapsed="0.030760"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:16:58.473096" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:16:58.472969" elapsed="0.045585"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:16:58.325690" elapsed="0.192926"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:16:55.626874" elapsed="2.891866"/>
+</test>
+<doc>End to End testing of the E-Commerce website</doc>
+<status status="PASS" start="2025-09-22T17:16:55.543476" elapsed="2.975559"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="E2E testing" id="s1" pass="1" fail="0" skip="0">E2E testing</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-09-22T17:48:17.830364" rpa="false" schemaversion="5">
+<suite id="s1" name="E2E testing" source="/Users/rityjacob/Projects/Study/RPA/E-Commerce Test Automation Suite/Testcases/E2E_testing.robot">
+<test id="s1-t1" name="Open Website and Login" line="7">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:17.907775" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>headless=true</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:48:17.907669" elapsed="1.560568"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:48:19.468547" elapsed="0.359671"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:17.907391" elapsed="1.921553"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:19.832233" level="INFO">Using existing browser from index 1.</msg>
+<msg time="2025-09-22T17:48:19.832306" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>headless=true</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:48:19.831812" elapsed="0.027331"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:48:19.859253" elapsed="0.000854"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:19.830482" elapsed="0.029670"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:19.860762" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:19.860389" elapsed="0.115757"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:19.976592" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:19.976278" elapsed="0.033613"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.010144" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.010020" elapsed="0.047666"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:19.860273" elapsed="0.197487"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:17.907115" elapsed="2.150872"/>
+</test>
+<test id="s1-t2" name="Add Products to Cart" line="11">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.059770" level="INFO">Using existing browser from index 1.</msg>
+<msg time="2025-09-22T17:48:20.059804" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>headless=true</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.059586" elapsed="0.025475"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.085182" elapsed="0.000890"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:20.059120" elapsed="0.026993"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.086504" level="INFO">Using existing browser from index 1.</msg>
+<msg time="2025-09-22T17:48:20.086527" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>headless=true</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.086402" elapsed="0.012763"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.099271" elapsed="0.000913"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:20.086250" elapsed="0.013971"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.100524" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.100427" elapsed="0.022708"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.123361" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.123229" elapsed="0.021259"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.144667" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.144574" elapsed="0.094749"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:20.100320" elapsed="0.139066"/>
+</kw>
+<kw name="Add Products" owner="resources">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.239717" level="INFO">Clicking button 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]'.</msg>
+<msg time="2025-09-22T17:48:20.605236" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-22T17:48:20.605409" level="FAIL">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</msg>
+<arg>xpath: //*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="FAIL" start="2025-09-22T17:48:20.239634" elapsed="0.368086">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</status>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id: add-to-cart-sauce-labs-bolt-t-shirt</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T17:48:20.607819" elapsed="0.000015"/>
+</kw>
+<status status="FAIL" start="2025-09-22T17:48:20.239509" elapsed="0.368387">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</status>
+</kw>
+<status status="FAIL" start="2025-09-22T17:48:20.058612" elapsed="0.549380">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</status>
+</test>
+<test id="s1-t3" name="Checkout and Complete Purchase" line="17">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.608412" level="INFO">Using existing browser from index 1.</msg>
+<msg time="2025-09-22T17:48:20.608430" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>headless=true</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.608323" elapsed="0.011287"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.619707" elapsed="0.000732"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:20.608223" elapsed="0.012250"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.620831" level="INFO">Using existing browser from index 1.</msg>
+<msg time="2025-09-22T17:48:20.620851" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>headless=true</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.620751" elapsed="0.012170"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.633012" elapsed="0.000795"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:20.620644" elapsed="0.013200"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.634140" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.634051" elapsed="0.021280"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.655603" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.655464" elapsed="0.021823"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.677453" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:48:20.677369" elapsed="0.016076"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:48:20.633945" elapsed="0.059546"/>
+</kw>
+<kw name="Add Products" owner="resources">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:48:20.693780" level="INFO">Clicking button 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]'.</msg>
+<msg time="2025-09-22T17:48:20.768129" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-22T17:48:20.768211" level="FAIL">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</msg>
+<arg>xpath: //*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="FAIL" start="2025-09-22T17:48:20.693710" elapsed="0.074962">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</status>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id: add-to-cart-sauce-labs-bolt-t-shirt</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T17:48:20.768751" elapsed="0.000013"/>
+</kw>
+<status status="FAIL" start="2025-09-22T17:48:20.693599" elapsed="0.075207">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</status>
+</kw>
+<kw name="Checkout" owner="resources">
+<status status="NOT RUN" start="2025-09-22T17:48:20.768927" elapsed="0.000023"/>
+</kw>
+<status status="FAIL" start="2025-09-22T17:48:20.608089" elapsed="0.160946">Button with locator 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' not found.</status>
+</test>
+<doc>End to End testing of the E-Commerce website</doc>
+<status status="FAIL" start="2025-09-22T17:48:17.830813" elapsed="2.938429"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="E2E testing" id="s1" pass="1" fail="2" skip="0">E2E testing</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

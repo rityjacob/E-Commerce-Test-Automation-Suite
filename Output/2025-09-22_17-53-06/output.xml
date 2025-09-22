@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-09-22T17:53:06.561232" rpa="false" schemaversion="5">
+<suite id="s1" name="E2E testing" source="/Users/rityjacob/Projects/Study/RPA/E-Commerce Test Automation Suite/Testcases/E2E_testing.robot">
+<test id="s1-t1" name="Open Website and Login" line="7">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:53:06.615065" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2025-09-22T17:53:06.615139" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-09-22T17:53:06.615185" level="FAIL">AttributeError: 'Options' object has no attribute 'headless'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=headless=False</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-09-22T17:53:06.614957" elapsed="0.001200">AttributeError: 'Options' object has no attribute 'headless'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-09-22T17:53:06.616223" elapsed="0.000012"/>
+</kw>
+<status status="FAIL" start="2025-09-22T17:53:06.614704" elapsed="0.001577">AttributeError: 'Options' object has no attribute 'headless'</status>
+</kw>
+<status status="FAIL" start="2025-09-22T17:53:06.614432" elapsed="0.001927">Setup failed:
+AttributeError: 'Options' object has no attribute 'headless'</status>
+</test>
+<test id="s1-t2" name="Add Products to Cart" line="11">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:53:06.616735" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2025-09-22T17:53:06.616768" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-09-22T17:53:06.616794" level="FAIL">AttributeError: 'Options' object has no attribute 'headless'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=headless=False</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-09-22T17:53:06.616663" elapsed="0.000575">AttributeError: 'Options' object has no attribute 'headless'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-09-22T17:53:06.617296" elapsed="0.000013"/>
+</kw>
+<status status="FAIL" start="2025-09-22T17:53:06.616582" elapsed="0.000764">AttributeError: 'Options' object has no attribute 'headless'</status>
+</kw>
+<status status="FAIL" start="2025-09-22T17:53:06.616456" elapsed="0.000958">Setup failed:
+AttributeError: 'Options' object has no attribute 'headless'</status>
+</test>
+<test id="s1-t3" name="Checkout and Complete Purchase" line="17">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:53:06.617773" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2025-09-22T17:53:06.617804" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-09-22T17:53:06.617829" level="FAIL">AttributeError: 'Options' object has no attribute 'headless'</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=headless=False</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-09-22T17:53:06.617704" elapsed="0.000498">AttributeError: 'Options' object has no attribute 'headless'</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2025-09-22T17:53:06.618243" elapsed="0.000010"/>
+</kw>
+<status status="FAIL" start="2025-09-22T17:53:06.617627" elapsed="0.000656">AttributeError: 'Options' object has no attribute 'headless'</status>
+</kw>
+<status status="FAIL" start="2025-09-22T17:53:06.617504" elapsed="0.000831">Setup failed:
+AttributeError: 'Options' object has no attribute 'headless'</status>
+</test>
+<doc>End to End testing of the E-Commerce website</doc>
+<status status="FAIL" start="2025-09-22T17:53:06.561675" elapsed="0.056806"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="E2E testing" id="s1" pass="0" fail="3" skip="0">E2E testing</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

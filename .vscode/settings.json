@@ -1,0 +1,11 @@
+{
+  "robot.run.arguments": [
+    "--outputdir",
+    "Output/${datetime}"
+  ],
+
+
+    "robot.language-server.codeCompletions": false,
+    "robot.language-server.variables": false,
+    "robot.language-server.keywords": false
+}

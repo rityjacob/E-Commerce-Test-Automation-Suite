@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-09-22T17:55:46.110288" rpa="false" schemaversion="5">
+<suite id="s1" name="E2E testing" source="/Users/rityjacob/Projects/Study/RPA/E-Commerce Test Automation Suite/Testcases/E2E_testing.robot">
+<test id="s1-t1" name="Open Website and Login" line="7">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T17:55:46.194166" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x107beeba0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T17:55:46.194050" elapsed="0.000133"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T17:55:46.194234" elapsed="0.000050"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:46.194424" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:55:46.194329" elapsed="1.256819"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:55:47.451373" elapsed="0.016596"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:46.193798" elapsed="1.274265"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T17:55:47.468737" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x107d91310&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T17:55:47.468537" elapsed="0.000218"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T17:55:47.468795" elapsed="0.000047"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:47.468999" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:55:47.468892" elapsed="0.617505"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.086649" elapsed="0.027307"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:47.468351" elapsed="0.645729"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:48.114920" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.114461" elapsed="0.093176"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:48.208104" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.207877" elapsed="0.028757"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:48.236838" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.236735" elapsed="0.050083"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:48.114278" elapsed="0.172657"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:46.193506" elapsed="2.093955"/>
+</test>
+<test id="s1-t2" name="Add Products to Cart" line="11">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T17:55:48.289259" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x107b53ed0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.288798" elapsed="0.000479"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.289452" elapsed="0.000078"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:48.289716" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.289597" elapsed="0.530374"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.820268" elapsed="0.171581"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:48.288588" elapsed="0.703338"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T17:55:48.992472" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x107ba3950&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.992288" elapsed="0.000202"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.992532" elapsed="0.000056"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:48.992752" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:55:48.992644" elapsed="0.629339"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.622269" elapsed="0.016680"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:48.992133" elapsed="0.646907"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:49.640066" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.639639" elapsed="0.090030"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:49.729924" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.729788" elapsed="0.026022"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:49.756156" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.756033" elapsed="0.034357"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:49.639296" elapsed="0.151158"/>
+</kw>
+<kw name="Add Products" owner="resources">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:49.790838" level="INFO">Clicking button 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>xpath: //*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.790737" elapsed="0.036637"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:49.827593" level="INFO">Clicking button 'id: add-to-cart-sauce-labs-bolt-t-shirt'.</msg>
+<arg>id: add-to-cart-sauce-labs-bolt-t-shirt</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.827481" elapsed="0.024172"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:49.790583" elapsed="0.061138"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:48.287878" elapsed="1.563971"/>
+</test>
+<test id="s1-t3" name="Checkout and Complete Purchase" line="17">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T17:55:49.852680" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x107dc4e90&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.852430" elapsed="0.000265"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.852741" elapsed="0.000060"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:49.852975" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:55:49.852866" elapsed="0.727724"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:55:50.580986" elapsed="0.018414"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:49.852295" elapsed="0.747405"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T17:55:50.600961" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x107bcee70&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T17:55:50.600478" elapsed="0.000509"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T17:55:50.601051" elapsed="0.000078"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:50.601380" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T17:55:50.601193" elapsed="0.793733"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T17:55:51.395713" elapsed="0.017265"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:50.600235" elapsed="0.812837"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:51.413696" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:51.413516" elapsed="0.089630"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:51.503403" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:51.503272" elapsed="0.027288"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:51.530750" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:51.530657" elapsed="0.032188"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:51.413306" elapsed="0.149601"/>
+</kw>
+<kw name="Add Products" owner="resources">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:51.563431" level="INFO">Clicking button 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>xpath: //*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:51.563335" elapsed="0.029330"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:51.592871" level="INFO">Clicking button 'id: add-to-cart-sauce-labs-bolt-t-shirt'.</msg>
+<arg>id: add-to-cart-sauce-labs-bolt-t-shirt</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:51.592767" elapsed="0.028423"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:51.563131" elapsed="0.058132"/>
+</kw>
+<kw name="Checkout" owner="resources">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-22T17:55:51.621653" level="INFO">Clicking link 'xpath: //*[@id="shopping_cart_container"]/a'.</msg>
+<arg>xpath: //*[@id="shopping_cart_container"]/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T17:55:51.621558" elapsed="0.025716"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:51.621428" elapsed="0.025907"/>
+</kw>
+<status status="PASS" start="2025-09-22T17:55:49.852075" elapsed="1.795384"/>
+</test>
+<doc>End to End testing of the E-Commerce website</doc>
+<status status="PASS" start="2025-09-22T17:55:46.111076" elapsed="5.536993"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="E2E testing" id="s1" pass="3" fail="0" skip="0">E2E testing</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
