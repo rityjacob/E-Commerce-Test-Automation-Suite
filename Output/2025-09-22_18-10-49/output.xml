@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on darwin)" generated="2025-09-22T18:10:50.022292" rpa="false" schemaversion="5">
+<suite id="s1" name="E2E testing" source="/Users/rityjacob/Projects/Study/RPA/E-Commerce Test Automation Suite/Testcases/E2E_testing.robot">
+<test id="s1-t1" name="Open Website and Login" line="7">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T18:10:50.109286" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x102caaba0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T18:10:50.109166" elapsed="0.000138"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T18:10:50.109358" elapsed="0.000055"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:50.109553" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T18:10:50.109459" elapsed="1.826128"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T18:10:51.935881" elapsed="0.017543"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:50.108889" elapsed="1.844650"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T18:10:51.954179" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x102d4d310&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T18:10:51.953986" elapsed="0.000213"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T18:10:51.954352" elapsed="0.000058"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:51.954837" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T18:10:51.954536" elapsed="0.516370"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T18:10:52.471123" elapsed="0.068652"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:51.953807" elapsed="0.586101"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:52.540614" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2025-09-22T18:10:52.963481" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-22T18:10:52.963608" level="FAIL">Element with locator 'id:user-name' not found.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-09-22T18:10:52.540352" elapsed="0.425394">Element with locator 'id:user-name' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T18:10:52.965848" elapsed="0.000016"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T18:10:52.965906" elapsed="0.000008"/>
+</kw>
+<status status="FAIL" start="2025-09-22T18:10:52.540177" elapsed="0.425787">Element with locator 'id:user-name' not found.</status>
+</kw>
+<status status="FAIL" start="2025-09-22T18:10:50.108615" elapsed="2.857455">Element with locator 'id:user-name' not found.</status>
+</test>
+<test id="s1-t2" name="Add Products to Cart" line="11">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T18:10:52.966576" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x102d4e5d0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T18:10:52.966447" elapsed="0.000141"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T18:10:52.966623" elapsed="0.000042"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:52.966794" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T18:10:52.966707" elapsed="0.703629"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T18:10:53.670629" elapsed="0.017886"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:52.966351" elapsed="0.722271"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T18:10:53.689321" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x102c5fe10&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T18:10:53.689092" elapsed="0.000252"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T18:10:53.689401" elapsed="0.000069"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:53.689681" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T18:10:53.689542" elapsed="0.509764"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.200233" elapsed="0.183083"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:53.688881" elapsed="0.694515"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:54.383917" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.383759" elapsed="0.103580"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:54.487735" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.487442" elapsed="0.032652"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:54.520322" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.520212" elapsed="0.046653"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:54.383585" elapsed="0.183362"/>
+</kw>
+<kw name="Add Products" owner="resources">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:54.567562" level="INFO">Clicking button 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>xpath: //*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.567420" elapsed="0.030606"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:54.598232" level="INFO">Clicking button 'id: add-to-cart-sauce-labs-bolt-t-shirt'.</msg>
+<arg>id: add-to-cart-sauce-labs-bolt-t-shirt</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.598131" elapsed="0.023487"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:54.567219" elapsed="0.054465"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:52.966191" elapsed="1.655634"/>
+</test>
+<test id="s1-t3" name="Checkout and Complete Purchase" line="17">
+<kw name="Open Website" owner="resources" type="SETUP">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T18:10:54.622477" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x102db9350&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.622301" elapsed="0.000190"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.622532" elapsed="0.000050"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:54.622721" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T18:10:54.622632" elapsed="0.688342"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T18:10:55.311379" elapsed="0.017417"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:54.622185" elapsed="0.706725"/>
+</kw>
+<kw name="Open Website" owner="resources">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-22T18:10:55.330302" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x102c8f1d0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-22T18:10:55.329893" elapsed="0.000433"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-22T18:10:55.330377" elapsed="0.000075"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:55.330744" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<arg>options=${options}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-22T18:10:55.330517" elapsed="0.660719"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-22T18:10:55.991518" elapsed="0.016338"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:55.329451" elapsed="0.678490"/>
+</kw>
+<kw name="Login" owner="resources">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.008488" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:56.008329" elapsed="0.085002"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.093561" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:56.093441" elapsed="0.025422"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.119056" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:56.118964" elapsed="0.030951"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:56.008157" elapsed="0.141830"/>
+</kw>
+<kw name="Add Products" owner="resources">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.150604" level="INFO">Clicking button 'xpath: //*[@id="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>xpath: //*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:56.150498" elapsed="0.032945"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.183642" level="INFO">Clicking button 'id: add-to-cart-sauce-labs-bolt-t-shirt'.</msg>
+<arg>id: add-to-cart-sauce-labs-bolt-t-shirt</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:56.183542" elapsed="0.021326"/>
+</kw>
+<status status="PASS" start="2025-09-22T18:10:56.150211" elapsed="0.054724"/>
+</kw>
+<kw name="Checkout" owner="resources">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.205495" level="INFO">Clicking link 'xpath: //*[@id="shopping_cart_container"]/a'.</msg>
+<arg>xpath: //*[@id="shopping_cart_container"]/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:56.205337" elapsed="0.021639"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.227168" level="INFO">Clicking button 'id: checkout'.</msg>
+<arg>id: checkout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-22T18:10:56.227073" elapsed="0.024438"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-22T18:10:56.251701" level="INFO">Typing text 'Chris' into text field 'id: first-name'.</msg>
+<msg time="2025-09-22T18:10:56.911780" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-22T18:10:56.911978" level="FAIL">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=140.0.7339.185); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+0   chromedriver                        0x0000000100eaf418 cxxbridge1$str$ptr + 2882044
+1   chromedriver                        0x0000000100ea73b4 cxxbridge1$str$ptr + 2849176
+2   chromedriver                        0x00000001009d0ec4 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73040
+3   chromedriver                        0x0000000100a13050 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 343772
+4   chromedriver                        0x0000000100a11a90 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 338204
+5   chromedriver                        0x0000000100a0dcac _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 322360
+6   chromedriver                        0x0000000100a59604 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631952
+7   chromedriver                        0x0000000100a0c0d0 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315228
+8   chromedriver                        0x0000000100e73b08 cxxbridge1$str$ptr + 2638060
+9   chromedriver                        0x0000000100e76d20 cxxbridge1$str$ptr + 2650884
+10  chromedriver                        0x0000000100e54e58 cxxbridge1$str$ptr + 2511932
+11  chromedriver                        0x0000000100e775cc cxxbridge1$str$ptr + 2653104
+12  chromedriver                        0x0000000100e4659c cxxbridge1$str$ptr + 2452352
+13  chromedriver                        0x0000000100e969f0 cxxbridge1$str$ptr + 2781140
+14  chromedriver                        0x0000000100e96b70 cxxbridge1$str$ptr + 2781524
+15  chromedriver                        0x0000000100ea7000 cxxbridge1$str$ptr + 2848228
+16  libsystem_pthread.dylib             0x0000000187963c0c _pthread_start + 136
+17  libsystem_pthread.dylib             0x000000018795eb80 thread_start + 8
+</msg>
+<arg>id: first-name</arg>
+<arg>Chris</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-09-22T18:10:56.251602" elapsed="0.662457">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=140.0.7339.185); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+0   chromedriver                        0x0000000100eaf418 cxxbridge1$str$ptr + 2882044
+1   chromedriver                        0x0000000100ea73b4 cxxbridge1$str$ptr + 2849176
+2   chromedriver                        0x00000001009d0ec4 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73040
+3   chromedriver                        0x0000000100a13050 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 343772
+4   chromedriver                        0x0000000100a11a90 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 338204
+5   chromedriver                        0x0000000100a0dcac _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 322360
+6   chromedriver                        0x0000000100a59604 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631952
+7   chromedriver                        0x0000000100a0c0d0 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315228
+8   chromedriver                        0x0000000100e73b08 cxxbridge1$str$ptr + 2638060
+9   chromedriver                        0x0000000100e76d20 cxxbridge1$str$ptr + 2650884
+10  chromedriver                        0x0000000100e54e58 cxxbridge1$str$ptr + 2511932
+11  chromedriver                        0x0000000100e775cc cxxbridge1$str$ptr + 2653104
+12  chromedriver                        0x0000000100e4659c cxxbridge1$str$ptr + 2452352
+13  chromedriver                        0x0000000100e969f0 cxxbridge1$str$ptr + 2781140
+14  chromedriver                        0x0000000100e96b70 cxxbridge1$str$ptr + 2781524
+15  chromedriver                        0x0000000100ea7000 cxxbridge1$str$ptr + 2848228
+16  libsystem_pthread.dylib             0x0000000187963c0c _pthread_start + 136
+17  libsystem_pthread.dylib             0x000000018795eb80 thread_start + 8
+</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id: last-name</arg>
+<arg>Smith</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T18:10:56.914201" elapsed="0.000016"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id: postal-code</arg>
+<arg>12345</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T18:10:56.914253" elapsed="0.000008"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id: continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T18:10:56.914290" elapsed="0.000007"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id: finish</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-09-22T18:10:56.914321" elapsed="0.000006"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Thank you for your order!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-09-22T18:10:56.914355" elapsed="0.000008"/>
+</kw>
+<status status="FAIL" start="2025-09-22T18:10:56.205103" elapsed="0.709326">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=140.0.7339.185); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+0   chromedriver                        0x0000000100eaf418 cxxbridge1$str$ptr + 2882044
+1   chromedriver                        0x0000000100ea73b4 cxxbridge1$str$ptr + 2849176
+2   chromedriver                        0x00000001009d0ec4 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73040
+3   chromedriver                        0x0000000100a13050 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 343772
+4   chromedriver                        0x0000000100a11a90 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 338204
+5   chromedriver                        0x0000000100a0dcac _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 322360
+6   chromedriver                        0x0000000100a59604 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631952
+7   chromedriver                        0x0000000100a0c0d0 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315228
+8   chromedriver                        0x0000000100e73b08 cxxbridge1$str$ptr + 2638060
+9   chromedriver                        0x0000000100e76d20 cxxbridge1$str$ptr + 2650884
+10  chromedriver                        0x0000000100e54e58 cxxbridge1$str$ptr + 2511932
+11  chromedriver                        0x0000000100e775cc cxxbridge1$str$ptr + 2653104
+12  chromedriver                        0x0000000100e4659c cxxbridge1$str$ptr + 2452352
+13  chromedriver                        0x0000000100e969f0 cxxbridge1$str$ptr + 2781140
+14  chromedriver                        0x0000000100e96b70 cxxbridge1$str$ptr + 2781524
+15  chromedriver                        0x0000000100ea7000 cxxbridge1$str$ptr + 2848228
+16  libsystem_pthread.dylib             0x0000000187963c0c _pthread_start + 136
+17  libsystem_pthread.dylib             0x000000018795eb80 thread_start + 8
+</status>
+</kw>
+<status status="FAIL" start="2025-09-22T18:10:54.622005" elapsed="2.292542">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=140.0.7339.185); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+0   chromedriver                        0x0000000100eaf418 cxxbridge1$str$ptr + 2882044
+1   chromedriver                        0x0000000100ea73b4 cxxbridge1$str$ptr + 2849176
+2   chromedriver                        0x00000001009d0ec4 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73040
+3   chromedriver                        0x0000000100a13050 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 343772
+4   chromedriver                        0x0000000100a11a90 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 338204
+5   chromedriver                        0x0000000100a0dcac _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 322360
+6   chromedriver                        0x0000000100a59604 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631952
+7   chromedriver                        0x0000000100a0c0d0 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315228
+8   chromedriver                        0x0000000100e73b08 cxxbridge1$str$ptr + 2638060
+9   chromedriver                        0x0000000100e76d20 cxxbridge1$str$ptr + 2650884
+10  chromedriver                        0x0000000100e54e58 cxxbridge1$str$ptr + 2511932
+11  chromedriver                        0x0000000100e775cc cxxbridge1$str$ptr + 2653104
+12  chromedriver                        0x0000000100e4659c cxxbridge1$str$ptr + 2452352
+13  chromedriver                        0x0000000100e969f0 cxxbridge1$str$ptr + 2781140
+14  chromedriver                        0x0000000100e96b70 cxxbridge1$str$ptr + 2781524
+15  chromedriver                        0x0000000100ea7000 cxxbridge1$str$ptr + 2848228
+16  libsystem_pthread.dylib             0x0000000187963c0c _pthread_start + 136
+17  libsystem_pthread.dylib             0x000000018795eb80 thread_start + 8
+</status>
+</test>
+<doc>End to End testing of the E-Commerce website</doc>
+<status status="FAIL" start="2025-09-22T18:10:50.023270" elapsed="6.891751"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="E2E testing" id="s1" pass="1" fail="2" skip="0">E2E testing</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

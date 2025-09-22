@@ -27,3 +27,11 @@ Add Products
 
 Checkout
     Click Link    xpath: //*[@id="shopping_cart_container"]/a
+    Click button    id: checkout
+    Input text    xpath: //*[@id="first-name"]    John
+    Input text    xpath: //*[@id="last-name"]     Smith
+    Input text    id: postal-code   12345
+    Click button    id: continue
+    Click button    xpath: //*[@id="finish"]
+    Page Should Contain    Thank you for your order!
+
