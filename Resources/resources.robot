@@ -13,7 +13,11 @@ ${password}    secret_sauce
 Open Website
     ${options}=    Evaluate    sys.modules['selenium.webdriver'].ChromeOptions()    sys, selenium.webdriver
     Call Method    ${options}    add_argument    --headless
-    Open browser    ${url}    chrome    options=${options}
+    Call Method    ${options}    add_argument    --no-sandbox
+    Call Method    ${options}    add_argument    --disable-dev-shm-usage
+    ${driver}=     Evaluate    __import__('webdriver_manager.chrome').ChromeDriverManager().install()
+    Create Webdriver    Chrome    options=${options}    executable_path=${driver}
+    Go To    ${url}
     Maximize Browser Window
 
 Login
