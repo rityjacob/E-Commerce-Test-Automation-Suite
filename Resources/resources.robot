@@ -12,22 +12,23 @@ ${password}    secret_sauce
 
 *** Keywords ***
 Open Website
-    # Import Chrome Options and create options object
-    ${Options}=    Evaluate    __import__('selenium.webdriver.chrome.options').Options
-    ${options}=    Evaluate    ${Options}()    ${Options}
-    Call Method    ${options}    add_argument    --headless
-    Call Method    ${options}    add_argument    --no-sandbox
-    Call Method    ${options}    add_argument    --disable-dev-shm-usage
+    Open Website
+    # Import Options class properly with fromlist
+    ${options_class}=    Evaluate    __import__('selenium.webdriver.chrome.options', fromlist=['Options']).Options
+    ${options}=          Evaluate    ${options_class}()    ${options_class}
+    Call Method          ${options}    add_argument    --headless
+    Call Method          ${options}    add_argument    --no-sandbox
+    Call Method          ${options}    add_argument    --disable-dev-shm-usage
 
-    # Get matching ChromeDriver path from webdriver-manager
-    ${ChromeDriverManager}=    Evaluate    __import__('webdriver_manager.chrome').ChromeDriverManager
-    ${driver_path}=            Evaluate    ${ChromeDriverManager}().install()    ${ChromeDriverManager}
+    # Import ChromeDriverManager correctly
+    ${manager_class}=    Evaluate    __import__('webdriver_manager.chrome', fromlist=['ChromeDriverManager']).ChromeDriverManager
+    ${driver_path}=      Evaluate    ${manager_class}().install()    ${manager_class}
 
-    # Use Create WebDriver with driver path and options
-    Create WebDriver   Chrome    executable_path=${driver_path}    options=${options}
-    Go To              ${url}
+    # Create WebDriver using correct driver and options
+    Create WebDriver     Chrome    executable_path=${driver_path}    options=${options}
+    Go To                ${url}
     Maximize Browser Window
-    
+
 Login
     Input text    id:user-name    ${username}
     Input text    id:password     ${password}
