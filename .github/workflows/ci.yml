@@ -38,7 +38,7 @@ jobs:
           robot --variable BROWSER:headlesschrome --test "Checkout and Complete Purchase" Testcases/E2E_testing.robot
 
       - name: Upload Robot Reports
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: robot-reports
           path: |
