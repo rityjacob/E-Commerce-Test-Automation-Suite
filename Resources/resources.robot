@@ -34,8 +34,10 @@ Add Products
     Click button    id:add-to-cart-sauce-labs-bolt-t-shirt
 
 Checkout
+    Wait Until Page Contains Element    css:#shopping_cart_container a    20s
     Click Element    css:#shopping_cart_container a
-    Wait Until Page Contains Element    id:checkout    20s
+    Wait Until Location Contains    cart    20s
+    Wait Until Page Contains Element    id:checkout    40s
     Click button    id:checkout
     Wait Until Page Contains Element    id:first-name    20s
     Input text    id:first-name    John
