@@ -6,21 +6,20 @@ Library    SeleniumLibrary
 ${url}    https://www.saucedemo.com
 ${username}    standard_user
 ${password}    secret_sauce
+${CHROME_ARG_HEADLESS}    --headless
+${CHROME_ARG_NO_SANDBOX}    --no-sandbox
+${CHROME_ARG_DISABLE_DEV_SHM}    --disable-dev-shm-usage
 
 
 *** Keywords ***
 Open Website
-    # Import Options class properly with modules=
-    ${options}=    Evaluate    Options()    modules=selenium.webdriver.chrome.options
-    Call Method    ${options}    add_argument    --headless=new
-    Call Method    ${options}    add_argument    --no-sandbox
-    Call Method    ${options}    add_argument    --disable-dev-shm-usage
-
-    # Get ChromeDriver via webdriver-manager
-    ${driver_path}=    Evaluate    ChromeDriverManager().install()    modules=webdriver_manager.chrome
-
-    # Create WebDriver using correct driver and options
-    Create WebDriver    Chrome    executable_path=${driver_path}    options=${options}
+    # Initialize Chrome options using fully-qualified reference; import top-level selenium only
+    ${options}=    Evaluate    selenium.webdriver.chrome.options.Options()    modules=selenium
+    Call Method    ${options}    add_argument    ${CHROME_ARG_HEADLESS}
+    Call Method    ${options}    add_argument    ${CHROME_ARG_NO_SANDBOX}
+    Call Method    ${options}    add_argument    ${CHROME_ARG_DISABLE_DEV_SHM}
+    # Let Selenium Manager handle the driver; just pass options
+    Create WebDriver    Chrome    options=${options}
     Go To    ${url}
     Maximize Browser Window
 
@@ -31,16 +30,19 @@ Login
     Click button    id:login-button
 
 Add Products
-    Click button    xpath: //*[@id="add-to-cart-sauce-labs-backpack"] 
-    Click button    id: add-to-cart-sauce-labs-bolt-t-shirt
+    Click button    id:add-to-cart-sauce-labs-backpack
+    Click button    id:add-to-cart-sauce-labs-bolt-t-shirt
 
 Checkout
-    Click Link    xpath: //*[@id="shopping_cart_container"]/a
-    Click button    id: checkout
-    Input text    xpath: //*[@id="first-name"]    John
-    Input text    xpath: //*[@id="last-name"]     Smith
-    Input text    id: postal-code   12345
-    Click button    id: continue
-    Click button    xpath: //*[@id="finish"]
+    Click Element    css:#shopping_cart_container a
+    Wait Until Page Contains Element    id:checkout    20s
+    Click button    id:checkout
+    Wait Until Page Contains Element    id:first-name    20s
+    Input text    id:first-name    John
+    Input text    id:last-name     Smith
+    Input text    id:postal-code   12345
+    Click button    id:continue
+    Wait Until Page Contains Element    id:finish    20s
+    Click button    id:finish
     Page Should Contain    Thank you for your order!
 
