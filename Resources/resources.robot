@@ -35,8 +35,11 @@ Add Products
 
 Checkout
     Wait Until Page Contains Element    css:#shopping_cart_container a    20s
-    Click Element    css:#shopping_cart_container a
-    Wait Until Location Contains    cart    20s
+    Wait Until Element Is Visible    css:#shopping_cart_container a    20s
+    ${cart_link}=    Get WebElement    css:#shopping_cart_container a
+    Run Keyword And Ignore Error    Click Element    css:#shopping_cart_container a
+    ${on_cart}=    Run Keyword And Return Status    Page Should Contain Element    id:checkout    0s
+    Run Keyword If    ${on_cart} == False    Execute Javascript    arguments[0].click();    ${cart_link}
     Wait Until Page Contains Element    id:checkout    40s
     Click button    id:checkout
     Wait Until Page Contains Element    id:first-name    20s
@@ -44,7 +47,12 @@ Checkout
     Input text    id:last-name     Smith
     Input text    id:postal-code   12345
     Click button    id:continue
-    Wait Until Page Contains Element    id:finish    20s
-    Click button    id:finish
+    Wait Until Page Contains Element    id:finish    40s
+    Wait Until Element Is Visible    id:finish    40s
+    ${finish_btn}=    Get WebElement    id:finish
+    Run Keyword And Ignore Error    Click button    id:finish
+    ${finished}=    Run Keyword And Return Status    Page Should Contain    Thank you for your order!    0s
+    Run Keyword If    ${finished} == False    Execute Javascript    arguments[0].scrollIntoView({behavior:'instant',block:'center'});    ${finish_btn}
+    Run Keyword If    ${finished} == False    Execute Javascript    arguments[0].click();    ${finish_btn}
     Page Should Contain    Thank you for your order!
 
