@@ -10,20 +10,24 @@ ${password}    secret_sauce
 
 *** Keywords ***
 
+*** Keywords ***
 Open Website
-    # Import and create Chrome options
-    ${Options}=    Evaluate    __import__('selenium.webdriver').ChromeOptions()
-    Call Method    ${Options}    add_argument    --headless
-    Call Method    ${Options}    add_argument    --no-sandbox
-    Call Method    ${Options}    add_argument    --disable-dev-shm-usage
+    # Import Chrome Options and create options object
+    ${Options}=    Evaluate    __import__('selenium.webdriver.chrome.options').Options
+    ${options}=    Evaluate    ${Options}()    ${Options}
+    Call Method    ${options}    add_argument    --headless
+    Call Method    ${options}    add_argument    --no-sandbox
+    Call Method    ${options}    add_argument    --disable-dev-shm-usage
 
-    # Get matching ChromeDriver path from webdriver_manager
-    ${driver_path}=    Evaluate    __import__('webdriver_manager.chrome').ChromeDriverManager().install()
+    # Get matching ChromeDriver path from webdriver-manager
+    ${ChromeDriverManager}=    Evaluate    __import__('webdriver_manager.chrome').ChromeDriverManager
+    ${driver_path}=            Evaluate    ${ChromeDriverManager}().install()    ${ChromeDriverManager}
 
-    # Use Create WebDriver without the Service object
-    Create WebDriver    Chrome    executable_path=${driver_path}    options=${Options}
-    Go To    ${url}
+    # Use Create WebDriver with driver path and options
+    Create WebDriver   Chrome    executable_path=${driver_path}    options=${options}
+    Go To              ${url}
     Maximize Browser Window
+    
 Login
     Input text    id:user-name    ${username}
     Input text    id:password     ${password}
