@@ -9,10 +9,7 @@ ${password}    secret_sauce
 
 
 *** Keywords ***
-
-*** Keywords ***
 Open Website
-    Open Website
     # Import Options class properly with fromlist
     ${options_class}=    Evaluate    __import__('selenium.webdriver.chrome.options', fromlist=['Options']).Options
     ${options}=          Evaluate    ${options_class}()    ${options_class}
