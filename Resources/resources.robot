@@ -11,24 +11,19 @@ ${password}    secret_sauce
 *** Keywords ***
 
 Open Website
-    # Get Chrome Options via importlib to avoid __import__ quirks
-    ${options}=        Evaluate    __import__('importlib').import_module('selenium.webdriver.chrome.options').Options()
-    Call Method        ${options}    add_argument    --headless
-    Call Method        ${options}    add_argument    --no-sandbox
-    Call Method        ${options}    add_argument    --disable-dev-shm-usage
+    # Import and create Chrome options
+    ${Options}=    Evaluate    __import__('selenium.webdriver').ChromeOptions()
+    Call Method    ${Options}    add_argument    --headless
+    Call Method    ${Options}    add_argument    --no-sandbox
+    Call Method    ${Options}    add_argument    --disable-dev-shm-usage
 
-    # Get a matching ChromeDriver path from webdriver-manager
-    ${driver_path}=    Evaluate    __import__('importlib').import_module('webdriver_manager.chrome').ChromeDriverManager().install()
+    # Get matching ChromeDriver path from webdriver_manager
+    ${driver_path}=    Evaluate    __import__('webdriver_manager.chrome').ChromeDriverManager().install()
 
-    # Create Selenium 4 Service object (modern way) with that driver
-    ${Service}=        Evaluate    __import__('importlib').import_module('selenium.webdriver.chrome.service').Service
-    ${service}=        Evaluate    ${Service}(executable_path=r"${driver_path}")    ${Service}
-
-    # Create the driver via SeleniumLibrary using the service + options
-    Create Webdriver   Chrome    service=${service}    options=${options}
-    Go To              ${url}
+    # Use Create WebDriver without the Service object
+    Create WebDriver    Chrome    executable_path=${driver_path}    options=${Options}
+    Go To    ${url}
     Maximize Browser Window
-
 Login
     Input text    id:user-name    ${username}
     Input text    id:password     ${password}
